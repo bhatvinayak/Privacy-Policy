@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Vinayak Bhat Apps</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --border: #e2e8f0;
+      --tag-bg: #eff6ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0f19;
+        --card: #131b2e;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #3b82f6;
+        --border: #1e293b;
+        --tag-bg: #1e293b;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+    }
+    h1 { font-size: 2rem; margin-bottom: 8px; font-weight: 700; }
+    .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+    .intro {
+      background: var(--tag-bg);
+      border-left: 4px solid var(--accent);
+      padding: 16px;
+      border-radius: 8px;
+      margin-bottom: 32px;
+      font-size: 0.95rem;
+    }
+    h2 { font-size: 1.3rem; margin-top: 28px; margin-bottom: 12px; font-weight: 600; color: var(--text); }
+    h3 { font-size: 1.1rem; margin-top: 16px; margin-bottom: 8px; font-weight: 600; }
+    p { margin-bottom: 12px; color: var(--muted); font-size: 0.98rem; }
+    ul { margin-left: 24px; margin-bottom: 16px; color: var(--muted); font-size: 0.98rem; }
+    li { margin-bottom: 6px; }
+    strong { color: var(--text); }
+    .app-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 16px;
+      background: rgba(0,0,0,0.01);
+    }
+    .app-title { font-weight: 600; color: var(--text); font-size: 1.05rem; }
+    .app-pkg { font-family: monospace; font-size: 0.85rem; color: var(--accent); margin-bottom: 8px; }
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <div class="updated">Last Updated: September 20, 2026</div>
+
+    <div class="intro">
+      <strong>Overview:</strong> This Privacy Policy applies to all mobile applications developed and published by <strong>Vinayak Bhat</strong> under the Google Play developer namespace <code>com.bhatvinayak.*</code>. We prioritize user privacy and are committed to transparency regarding how your data is handled.
+    </div>
+
+    <h2>1. Core Principles: Offline-First & Privacy</h2>
+    <p>Our applications are designed with an <strong>offline-first architecture</strong>. This means:</p>
+    <ul>
+      <li>Your data is stored <strong>locally on your device</strong> using encrypted on-device storage.</li>
+      <li>We do <strong>not</strong> operate central databases tracking your personal activity.</li>
+      <li>We do <strong>not</strong> sell, rent, monetize, or trade your personal information with third parties or data brokers.</li>
+      <li>No account creation or registration is required to use the core utility functions of these applications.</li>
+    </ul>
+
+    <h2>2. App-Specific Data Handling</h2>
+
+    <div class="app-card">
+      <div class="app-title">🧾 Warranty Tracker</div>
+      <div class="app-pkg">Package: com.bhatvinayak.warrantytracker</div>
+      <p><strong>Camera & Photos:</strong> When you scan an invoice or receipt, your camera or photo library is accessed solely to perform text extraction (Product Name, Purchase Date, Warranty Expiry Date). Invoices and warranty cards are stored strictly on your local device.</p>
+      <p><strong>Notifications:</strong> Used solely to schedule local alerts on your device prior to warranty expiry dates.</p>
+    </div>
+
+    <div class="app-card">
+      <div class="app-title">🏠 Home Maintenance Manager</div>
+      <div class="app-pkg">Package: com.bhatvinayak.homemaintenance</div>
+      <p><strong>Local Maintenance Records:</strong> Service dates, appliance models, technician contact names/phone numbers, and maintenance expenses are saved locally on your device.</p>
+      <p><strong>Reminders:</strong> Local notifications remind you when recurring household maintenance (e.g. RO filter change, AC servicing) is due.</p>
+    </div>
+
+    <div class="app-card">
+      <div class="app-title">📝 VoiceNotes - AI Task Memo Recorder</div>
+      <div class="app-pkg">Package: com.bhatvinayak.voicenotes</div>
+      <p><strong>Microphone & Audio:</strong> Audio recording permission is requested strictly to capture spoken memos and transcribe them into actionable task notes. Audio is processed solely for task extraction and is not stored or shared for voice profiling or advertising.</p>
+    </div>
+
+    <div class="app-card">
+      <div class="app-title">💰 Salary Calculator India</div>
+      <div class="app-pkg">Package: com.bhatvinayak.salarycalculator</div>
+      <p><strong>100% Offline Financial Calculations:</strong> All salary, tax regime comparisons (New vs Old Regime), and deduction simulations are computed mathematically on your device. No financial figures or CTC data are ever sent over the network.</p>
+    </div>
+
+    <div class="app-card">
+      <div class="app-title">🌿 Plant Care & AI Diagnosis</div>
+      <div class="app-pkg">Package: com.bhatvinayak.plantcare</div>
+      <p><strong>Camera:</strong> Used to photograph plant leaves for botanical specimen logging and health problem diagnosis.</p>
+      <p><strong>Botanical Journal:</strong> Watering logs, sunlight preferences, and diagnosis notes remain in local storage.</p>
+    </div>
+
+    <h2>3. Information We Do NOT Collect</h2>
+    <ul>
+      <li>We do <strong>not</strong> track your precise GPS location.</li>
+      <li>We do <strong>not</strong> collect advertising identifiers (IDFA / AAID) to profile you across other apps.</li>
+      <li>We do <strong>not</strong> access your address book, contacts, or biometric identification.</li>
+    </ul>
+
+    <h2>4. Children's Privacy</h2>
+    <p>Our applications are intended for general audience use (age 13 and older; recommended 18+ for financial/tax utilities). We do not knowingly collect personal identifiable information from children under the age of 13. If you believe a child has provided us with personal information, please contact us immediately so we can remove it.</p>
+
+    <h2>5. Data Security & User Control</h2>
+    <p>Because your data resides on your device, you have complete control over it at all times:</p>
+    <ul>
+      <li>You can edit or delete any specific record within each app's interface.</li>
+      <li>Clearing the app's cache/storage in your Android system settings or uninstalling the app permanently purges all local data.</li>
+    </ul>
+
+    <h2>6. Changes to This Privacy Policy</h2>
+    <p>We may update our Privacy Policy from time to time. Any changes will be posted on this page with an updated revision date. We encourage you to review this policy periodically.</p>
+
+    <h2>7. Contact Information</h2>
+    <p>If you have any questions, suggestions, or concerns regarding this Privacy Policy or your data, please contact:</p>
+    <p><strong>Developer:</strong> Vinayak Bhat<br>
+    <strong>Email:</strong> <a href="mailto:bhatvinayak@gmail.com">bhatvinayak@gmail.com</a></p>
+
+    <footer>
+      &copy; 2026 Vinayak Bhat. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
